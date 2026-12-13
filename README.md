@@ -5,7 +5,9 @@ Similar to your favorite other shells, it has history, tab complete, and even kn
 
 The supremely lazy developer who for whatever reason still refuses to let a robot handle all their version history can now get out of typing 4 characters every now and then!  Amazing!  We love it!
 
-But wait... there's more!  Since this is written in Golang it is super portable!  Ooooh!  And even if you compile it each time you use it, startup and execution time is nearly imperceptible to humans!  OH. MY. GOD. SOOO FAST!  We love fast terminals!  We love fast software!
+But wait there's more!  Just hit the `return` key (or `enter` maybe idfk your keyboard) to see the results of `git status`! SO MUCH TYPING TIME AND EFFORT SAVED!!!  SO FAST TO CHECK!!
+
+But wait... there's more!!  Since this is written in Golang it is super portable!  Ooooh!  And even if you recompile it EACH TIME you use it, startup and execution time is nearly imperceptible to humans!  OH. MY. GOD. SOOO FAST!  We love fast terminals!  We love fast software!
 
 Get your copy _TODAY_!!
 
